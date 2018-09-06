@@ -12,7 +12,7 @@ The following C++/Native C++ classes are exposed to the C# scripting API:
 * Input
 * Time
 * Basic math structures (missing functions like forward for vector3 etc...)
-Components:
+## Components
 * Render
 * Rigidbody
 * Box collider
