@@ -5,17 +5,22 @@ The following C++/Native C++ classes are exposed to the C# scripting API:
 * Model
 * AudioClip
 * Material
-
+* AudioClip
+* Model
+* Shader
+* Texture2D
+* Input
+* Time
+* Basic math structures (missing functions like forward for vector3 etc...)
 Components:
-
 * Render
 * Rigidbody
 * Box collider
 * Mesh collider
+* Sphere collider
 * Camera
 * Sound
-
-
+* Transform
 
 
 
