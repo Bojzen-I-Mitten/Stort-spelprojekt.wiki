@@ -5,8 +5,6 @@ The following C++/Native C++ classes are exposed to the C# scripting API:
 * Model
 * AudioClip
 * Material
-* AudioClip
-* Model
 * Shader
 * Texture2D
 * Input
