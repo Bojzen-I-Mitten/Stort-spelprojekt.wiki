@@ -3,7 +3,7 @@ No other properties than it's intensity and direction. Having the default intens
 * Point lights  
 The point light distance is controlled by attenuation factors which is interactively explained here: http://learnwebgl.brown37.net/09_lights/lights_attenuation.html  
 * Spot lights  
-Work the same way as a point light with it's attenuation factors. In addition to that one can choose an Inner and/or outer angle which can be explaned by this image:  https://imgur.com/a/72r22e0  
+Work the same way as a point light with it's attenuation factors. In addition to that one can choose an Inner and/or outer angle which can be explaned by this image:  ![](https://i.imgur.com/P1KWMpg.png)
 * Area lights  
 Also uses attenuation factors.  
 Have an x and y dimension that defines the rectangle of the area light.  
