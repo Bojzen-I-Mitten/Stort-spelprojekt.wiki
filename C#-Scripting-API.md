@@ -16,9 +16,11 @@ The following C++/Native C++ classes are exposed to the C# scripting API:
 * Box collider
 * Mesh collider
 * Sphere collider
+* Capsule collider
 * Camera
 * Sound
 * Transform
-
+* Light
+* RenderSkinned
 
 
